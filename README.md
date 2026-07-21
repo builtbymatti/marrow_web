@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo-wordmark.svg" width="190" alt="marrow" />
+  <img src="assets/logo-mark.svg" width="190" alt="marrow" />
 </p>
 
 <p align="center">
