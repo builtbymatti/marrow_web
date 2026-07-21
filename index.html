@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Marrow turns what matters on your screen into private, structured memory for your AI agents."
+    />
+    <meta name="theme-color" content="#f3f3f3" />
+    <link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://api.fontshare.com/v2/css?f[]=general-sans@200,300,400,500,600&amp;display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="vendor/gsap.min.js" defer></script>
+    <script src="vendor/ScrollTrigger.min.js" defer></script>
+    <script src="script.js" defer></script>
+    <title>marrow - context your agents can trust</title>
+  </head>
+  <body>
+    <main>
+      <header class="site-header">
+        <nav class="nav shell" aria-label="Primary">
+          <a class="brand" href="#top" aria-label="Marrow home">
+            <img class="brand__mark" src="assets/logo-mark.svg" alt="" />
+            <span class="brand__wordmark" aria-hidden="true">marrow</span>
+          </a>
+
+          <div class="nav__links">
+            <a class="nav__link" href="#how-it-works">how it works</a>
+            <a class="button button--small" href="#download">Download</a>
+          </div>
+        </nav>
+      </header>
+
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero__visual" aria-hidden="true">
+          <img class="hero__artwork" src="assets/hero-background.png" alt="" fetchpriority="high" />
+          <img class="hero__mark" src="assets/logo-mark-outline.svg" alt="" />
+        </div>
+
+        <div class="hero__inner shell">
+          <div class="hero__copy">
+            <h1 id="hero-title">context your agents can trust.</h1>
+            <p>
+              Private, structured memory from what matters on your screen. Read by Claude Code, Codex, and any agent
+              over MCP.
+            </p>
+            <a class="button button--primary" id="download" href="#download" aria-label="Download Marrow">
+              Download
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="compatibility" aria-label="Compatible agents">
+        <div class="compatibility__inner shell">
+          <p>Works with the agents you already use.</p>
+          <div class="agent-row" aria-label="Claude, OpenCode, Hermes, and Codex">
+            <img src="assets/agent-clear/agent-claude.png" alt="Claude" />
+            <img src="assets/agent-clear/agent-opencode.png" alt="OpenCode" />
+            <img src="assets/agent-clear/agent-hermes.png" alt="Hermes" />
+            <img src="assets/agent-clear/agent-codex.png" alt="Codex" />
+          </div>
+        </div>
+      </section>
+
+      <section class="process" id="how-it-works" aria-labelledby="process-title">
+        <img class="process__mark" src="assets/logo-mark-outline.svg" alt="" aria-hidden="true" />
+
+        <div class="process__inner shell">
+          <header class="process__header">
+            <h2 id="process-title">Raw. Refined. Kept.</h2>
+          </header>
+
+          <div class="process__stages">
+            <article class="process-stage process-stage--raw">
+              <figure class="process-stage__image">
+                <img
+                  src="assets/process-display/raw.png"
+                  alt="Dithered manuscript fragments representing unfiltered screen activity"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="process-stage__copy">
+                <h3>Raw</h3>
+                <p>What's on your screen, unfiltered.</p>
+              </div>
+            </article>
+
+            <article class="process-stage process-stage--refined">
+              <figure class="process-stage__image">
+                <img
+                  src="assets/process-display/refined.png"
+                  alt="Dithered alchemical apparatus refining raw material"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="process-stage__copy">
+                <h3>Refined</h3>
+                <p>An LLM keeps what matters: conversations, decisions, commitments. Not tab switches.</p>
+              </div>
+            </article>
+
+            <article class="process-stage process-stage--kept">
+              <figure class="process-stage__image">
+                <img
+                  src="assets/process-display/kept.png"
+                  alt="Dithered sealed vessel representing structured memory"
+                  loading="lazy"
+                />
+              </figure>
+              <div class="process-stage__copy">
+                <h3>Kept</h3>
+                <p>Structured notes, organized your way. Read by any agent that speaks MCP.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="promise" aria-labelledby="promise-title">
+        <div class="promise__inner shell">
+          <img class="promise__mark" src="assets/logo-mark-outline.svg" alt="" aria-hidden="true" />
+          <div class="promise__copy">
+            <h2 id="promise-title"><span>Your screen</span><span>stays yours.</span></h2>
+            <p>Marrow turns what matters into structured notes, then serves them to your agents through MCP.</p>
+          </div>
+          <a class="button button--primary" href="#download">Download</a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer__inner shell">
+          <a class="brand" href="#top" aria-label="Marrow home">
+            <img class="brand__mark" src="assets/logo-mark.svg" alt="" />
+            <span class="brand__wordmark" aria-hidden="true">marrow</span>
+          </a>
+          <p>Private context for agents.</p>
+          <div class="footer__links">
+            <a href="#how-it-works">how it works</a>
+            <a href="#download">download</a>
+            <a href="imprint.html">imprint</a>
+            <a href="privacy.html">privacy</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>

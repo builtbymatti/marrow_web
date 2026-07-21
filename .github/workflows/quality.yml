@@ -1,0 +1,27 @@
+name: quality
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  static-site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check site structure and references
+        run: python3 tools/check_site.py
+      - name: Check Python tools
+        run: python3 -m compileall -q tools
+      - name: Check shell scripts
+        run: |
+          sh -n tools/build_agent_assets.sh
+          sh -n tools/build_process_assets.sh
+          sh -n tools/build_user_assets.sh
